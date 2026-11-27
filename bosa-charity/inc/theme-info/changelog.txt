@@ -1,3 +1,12 @@
+= 1.0.7 =
+* License changed to GPLv2 or later.
+* Theme description updated.
+* Minimum requirements updated to WordPress 6.5 and PHP 7.4.
+* WordPress 7.1 compatibility update.
+
+= 1.0.6 =
+* Version bump to retrigger WordPress.org theme-update review.
+
 = 1.0.5 =
 * WordPress 7.0 compatibility update.
 
